@@ -56,7 +56,7 @@ nav{
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 180px;
+    padding: 100px;
     border-radius: 30px;
     background: linear-gradient(to right, #ffeb9b, #ffc83d);
 }
